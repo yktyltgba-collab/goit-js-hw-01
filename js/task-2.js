@@ -1,13 +1,10 @@
 'use strict'
 
 
-    let country = "Australia";
-    let price = 120;
-let deliveryFee = 50;
-let totalPrice = price + deliveryFee;
 
 function getShippingMessage(country, price, deliveryFee) {
-    return (`Shipping to ${(country)} will cost ${(totalPrice)} credits`)
+    
+    return (`Shipping to ${(country)} will cost ${(price + deliveryFee)} credits`)
 
 
 }

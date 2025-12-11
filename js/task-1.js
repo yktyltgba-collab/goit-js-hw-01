@@ -1,7 +1,7 @@
 'use strict'
 
-function makeTransaction(quantity, pricePerDroit) {
-return(`You ordered ${quantity} droids worth ${(quantity*pricePerDroit)} credits!`)
+function makeTransaction(quantity, pricePerDroid) {
+return(`You ordered ${quantity} droids worth ${(quantity*pricePerDroid)} credits!`)
 }
 makeTransaction()
 console.log(makeTransaction(5, 3000)); // "You ordered 5 droids worth 15000 credits!"

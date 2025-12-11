@@ -1,13 +1,14 @@
 'use strict'
 
-let content = 50;
-let padding = 8;
-let border = 4;
-padding *= 2;
-border *= 2;
+let content = "50px";
+let padding = "8px";
+let border = "4px";
 
 
 function getElementWidth(content, padding, border) {
+    
+padding *= 2;
+border *= 2;
     return (content + padding + border)
 
 }
