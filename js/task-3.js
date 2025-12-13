@@ -1,9 +1,10 @@
 'use strict'
 
 function getElementWidth(content, padding, border) {
-    numerical = Number.parseFloat(padding)*2;
-    numerical = Number.parseFloat(border)*2;
-    return  (parseFloat(content) + parseFloat(padding) + parseFloat(border));
+    let contentValue = parseFloat(content);
+    let paddingValue = parseFloat(padding)*2;
+    let borderValue = parseFloat(border)*2;
+    return  (contentValue + paddingValue + borderValue);
 
 }
 
